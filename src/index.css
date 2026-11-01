@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0A1A2F;
+  --color-navy-2: #11263F;
+  --color-navy-3: #1B3352;
+  --color-cyan: #22D3EE;
+  --color-cyan-2: #67E8F9;
+  --color-amber: #F59E0B;
+  --color-mist: #F3F6F9;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ink: #0A1A2F;
+  --color-paper: #F3F6F9;
+  --color-paper-2: #E2E8F0;
+  --color-mute: #64748B;
+  --color-stamp: #0E7490;
+  --font-serif: "Space Grotesk", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: #fff; color: #0A1A2F; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+section[id] { scroll-margin-top: 4.5rem; }
+:focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; }
+.grid-bg { background-image: linear-gradient(rgba(148,163,184,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,.08) 1px, transparent 1px); background-size: 40px 40px; }
+.flow { stroke-dasharray: 6 6; animation: flow 1.2s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -12; } }
+.reveal { animation: rise .7s ease both; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flow, .reveal { animation: none; } }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+  <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94A3B8" stroke-opacity=".08"/></pattern>
+  <radialGradient id="r" cx="80%" cy="40%" r="60%"><stop offset="0" stop-color="#22D3EE" stop-opacity=".14"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1584" height="396" fill="#0A1A2F"/><rect width="1584" height="396" fill="url(#g)"/><rect width="1584" height="396" fill="url(#r)"/>
+  <g font-family="Space Grotesk, Helvetica, Arial, sans-serif">
+    <g transform="translate(520 92)"><rect width="44" height="44" rx="11" fill="#11263F" stroke="#22D3EE" stroke-opacity=".4"/><path d="M12 22h8c3 0 4-9 9-9h3M20 22c3 0 4 9 9 9h3" fill="none" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="22" r="4" fill="#22D3EE"/><circle cx="32.5" cy="13" r="3.3" fill="#E2E8F0"/><circle cx="32.5" cy="31" r="3.3" fill="#F59E0B"/>
+      <text x="60" y="32" font-size="30" font-weight="600" fill="#fff">Tracevia</text></g>
+    <text x="520" y="200" font-size="46" font-weight="600" fill="#fff">Know where it came from.</text>
+    <text x="520" y="256" font-size="46" font-weight="600" fill="#22D3EE">Know what comes next.</text>
+    <text x="520" y="306" font-size="20" fill="#94A3B8" font-family="Inter, Helvetica, Arial, sans-serif">AI-assisted traceability and quality investigations for manufacturers and distributors</text>
+  </g>
+  <g font-family="JetBrains Mono, Menlo, monospace" font-size="13" transform="translate(1020 70)">
+    <path d="M110 40 C170 40 150 110 210 110 M110 40 C170 40 150 190 210 190 M330 110 C370 110 360 70 400 70 M330 110 C370 110 360 150 400 150 M330 190 C370 190 360 230 400 230" fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="6 6"/>
+    <rect x="-10" y="26" width="120" height="28" rx="6" fill="#22D3EE"/><text x="50" y="45" text-anchor="middle" fill="#0A1A2F" font-weight="600">RM-COC-0931</text>
+    <rect x="210" y="96" width="120" height="28" rx="6" fill="#0E3B52" stroke="#22D3EE"/><text x="270" y="115" text-anchor="middle" fill="#67E8F9">PB-2611-013</text>
+    <rect x="210" y="176" width="120" height="28" rx="6" fill="#0E3B52" stroke="#22D3EE"/><text x="270" y="195" text-anchor="middle" fill="#67E8F9">PB-2611-014</text>
+    <rect x="400" y="56" width="0" height="0"/>
+    <text x="404" y="74" fill="#CBD5E1">SH-7774</text><text x="404" y="154" fill="#CBD5E1">SH-7781</text><text x="404" y="234" fill="#F59E0B">SH-7790 · hold</text>
+  </g>
+</svg>
