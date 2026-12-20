@@ -37,7 +37,7 @@ export default function Demo() {
   return (
     <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-200/60">
       <div className="flex items-center justify-between border-b border-slate-200 bg-slate-50 px-4 py-2.5 text-xs">
-        <span className="font-mono text-slate-500">app.tracevia.site / Ikeja Foods Plant</span>
+        <span className="font-mono text-slate-500">app.tracevia.shop / Ikeja Foods Plant</span>
         <span className="rounded border border-slate-300 px-1.5 py-0.5 text-slate-500">Sample Data</span>
       </div>
       <div className="grid md:grid-cols-[190px_1fr]">

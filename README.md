@@ -1,6 +1,6 @@
 # Tracevia — website
 
-Marketing site for Tracevia (https://www.tracevia.site): AI-assisted product traceability and quality investigations for manufacturers and distributors. Vite + React + JavaScript + Tailwind CSS v4 + Lucide.
+Marketing site for Tracevia (https://www.tracevia.shop): AI-assisted product traceability and quality investigations for manufacturers and distributors. Vite + React + JavaScript + Tailwind CSS v4 + Lucide.
 
 ## Run
 ```
@@ -25,7 +25,7 @@ Copy `.env.example` to `.env`. `VITE_FORM_ENDPOINT` must be a URL that accepts P
 - `src/data/demo.js` — fictional demo data
 
 ## Deploy
-Vercel (`vercel.json`) or Netlify (`public/_redirects`), build command `npm run build`, output `dist`. Point `www.tracevia.site` at the host and redirect the apex to `www`. Browser support: current Chrome, Edge, Firefox, Safari.
+Vercel (`vercel.json`) or Netlify (`public/_redirects`), build command `npm run build`, output `dist`. Point `www.tracevia.shop` at the host and redirect the apex to `www`. Browser support: current Chrome, Edge, Firefox, Safari.
 
 ## AWS
 No AWS services are deployed yet. The AWS section describes the proposed architecture: S3, Textract, Bedrock, DynamoDB, Lambda, API Gateway, Cognito, EventBridge, SES, CloudWatch.

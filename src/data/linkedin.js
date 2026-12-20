@@ -25,6 +25,6 @@ Key capabilities:
 • Recall impact investigations that list potentially affected batches and shipments
 • An AI Quality Assistant that answers questions like "Which batches used material from Supplier B?" with evidence from linked records
 
-Tracevia is currently in development, with an interactive demo available at tracevia.site. We are speaking with quality and operations teams who want early access.`,
+Tracevia is currently in development, with an interactive demo available at tracevia.shop. We are speaking with quality and operations teams who want early access.`,
   specialties: ['Product Traceability', 'Quality Management', 'Supply Chain Visibility', 'Recall Management', 'Batch Tracking', 'Lot Genealogy', 'Supplier Quality', 'Quality Inspections', 'Root Cause Analysis', 'Document Processing', 'Certificates of Analysis', 'Food Safety Traceability', 'Pharmaceutical Distribution', 'Manufacturing Software', 'B2B SaaS', 'Artificial Intelligence', 'Natural Language Search', 'Corrective Actions (CAPA)', 'Cloud Software', 'Amazon Web Services'],
 }

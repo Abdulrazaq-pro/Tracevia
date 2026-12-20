@@ -1,6 +1,6 @@
 // AWS Activate application answers, derived from src/data/site.js. "assumed" marks anything to confirm before submitting.
 export const businessDetails = [
-  ['Company name and website', 'Tracevia — https://www.tracevia.site'],
+  ['Company name and website', 'Tracevia — https://www.tracevia.shop'],
   ['One-sentence description', 'Tracevia is AI-assisted SaaS that helps manufacturers and distributors trace products from supplier lot to shipment and investigate quality issues faster.'],
   ['Customers', 'Businesses — food & beverage, pharmaceutical distribution, consumer goods, agro-processing, industrial components, wholesale distribution'],
   ['Product stage', 'Idea / building'],
@@ -56,4 +56,4 @@ The platform links supplier records, raw-material lots, production batches, qual
 
 Our proposed AWS architecture uses Amazon Bedrock for inspection analysis and a natural-language quality assistant, Amazon Textract for document extraction, Amazon S3 for document storage, Amazon DynamoDB for batch, supplier and shipment records, AWS Lambda and Amazon API Gateway for backend services, Amazon Cognito for authentication, Amazon EventBridge for scheduled quality checks, Amazon SES for notifications and Amazon CloudWatch for monitoring.
 
-Target customers are food and beverage manufacturers, agro-processors, pharmaceutical distributors, consumer goods manufacturers, industrial component producers and wholesale distributors. The product is in development, with an interactive demo using sample data at tracevia.site.`
+Target customers are food and beverage manufacturers, agro-processors, pharmaceutical distributors, consumer goods manufacturers, industrial component producers and wholesale distributors. The product is in development, with an interactive demo using sample data at tracevia.shop.`
