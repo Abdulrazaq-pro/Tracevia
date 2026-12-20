@@ -13,7 +13,7 @@ class ErrorBoundary extends Component {
   static getDerivedStateFromError() { return { failed: true } }
   render() {
     if (this.state.failed)
-      return <div className="p-16 text-center">Something went wrong. Please refresh, or email <a className="underline" href="mailto:ademola@tracevia.site">ademola@tracevia.site</a>.</div>
+      return <div className="p-16 text-center">Something went wrong. Please refresh, or email <a className="underline" href="mailto:ademola@tracevia.shop">ademola@tracevia.shop</a>.</div>
     return this.props.children
   }
 }

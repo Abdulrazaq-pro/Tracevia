@@ -1,9 +1,9 @@
 // Single business record. Website, LinkedIn kit and AWS Activate answers all read from here.
 export const site = {
   name: 'Tracevia',
-  domain: 'tracevia.site',
-  url: 'https://www.tracevia.site',
-  email: 'ademola@tracevia.site',
+  domain: 'tracevia.shop',
+  url: 'https://www.tracevia.shop',
+  email: 'ademola@tracevia.shop',
   founded: '2026',
   stage: 'Ideating/building initial product',
   tagline: 'Know where it came from. Know what comes next.',

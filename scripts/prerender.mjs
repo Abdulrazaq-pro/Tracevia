@@ -6,9 +6,9 @@ import { render } from '../dist-ssr/entry-server.js'
 const template = fs.readFileSync('dist/index.html', 'utf8')
 const routes = {
   '/': null,
-  '/privacy': ['Privacy Policy — Tracevia', 'https://www.tracevia.site/privacy'],
-  '/terms': ['Terms of Service — Tracevia', 'https://www.tracevia.site/terms'],
-  '/app': ['Tracevia — Application Kit', 'https://www.tracevia.site/app'],
+  '/privacy': ['Privacy Policy — Tracevia', 'https://www.tracevia.shop/privacy'],
+  '/terms': ['Terms of Service — Tracevia', 'https://www.tracevia.shop/terms'],
+  '/app': ['Tracevia — Application Kit', 'https://www.tracevia.shop/app'],
   '/404': ['Page not found — Tracevia', null],
 }
 for (const [route, meta] of Object.entries(routes)) {
