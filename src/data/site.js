@@ -9,7 +9,7 @@ export const site = {
   tagline: 'Know where it came from. Know what comes next.',
   positioning:
     'Tracevia is AI-assisted traceability and quality software for manufacturers and distributors. It links suppliers, raw-material lots, production batches, inspections and shipments into one record, so quality teams can trace a defect to its source and find every affected shipment in minutes instead of days.',
-  linkedin: 'https://www.linkedin.com/company/tracevia',
+  linkedin: 'https://www.linkedin.com/company/trac-evia',
   founder: {
     name: 'Muhideen Ademola',
     title: 'Founder',

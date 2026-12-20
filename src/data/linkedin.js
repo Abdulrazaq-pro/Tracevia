@@ -9,7 +9,7 @@ export const linkedin = {
     ['Company size', '2-10 employees (verify)'],
     ['Founded', site.founded],
     ['Headquarters', 'Nigeria (confirm city before publishing)'],
-    ['Public URL', 'linkedin.com/company/tracevia'],
+    ['Public URL', 'linkedin.com/company/trac-evia'],
   ],
   tagline: 'AI-assisted product traceability and quality investigations for manufacturers and distributors.',
   overview: `Tracevia is building AI-assisted traceability and quality software for manufacturers, food processors, pharmaceutical distributors and consumer goods companies.

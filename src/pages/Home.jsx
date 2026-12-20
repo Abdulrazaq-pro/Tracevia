@@ -260,7 +260,7 @@ export default function Home() {
             <p className="mt-4 text-slate-600">Questions about traceability for your plant or warehouse, partnerships, or the product roadmap.</p>
             <div className="mt-6 space-y-3 text-sm">
               <a href={`mailto:${site.email}`} className="flex items-center gap-2 font-semibold hover:underline"><Mail className="h-4 w-4" /> {site.email}</a>
-              <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-semibold hover:underline"><Linkedin className="h-4 w-4" /> linkedin.com/company/tracevia</a>
+              <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-semibold hover:underline"><Linkedin className="h-4 w-4" /> linkedin.com/company/trac-evia</a>
             </div>
           </div>
           <div className="rounded-2xl border border-slate-200 p-6 sm:p-8">
